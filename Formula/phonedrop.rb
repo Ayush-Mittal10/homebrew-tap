@@ -3,8 +3,8 @@ class Phonedrop < Formula
 
   desc "AirDrop-style file and clipboard sharing between a Mac and any phone over Wi-Fi"
   homepage "https://github.com/Ayush-Mittal10/phonedrop"
-  url "https://files.pythonhosted.org/packages/bb/81/852bdc677c6cf1fabde4e9516f73782b6ec34fc4cc9d5ff0b8cd66573363/phonedrop-1.0.0.tar.gz"
-  sha256 "ebaab8f9eff70a4aeb9def079cf6f12843a5f6243f1e10a53acc3a9f8b8e1676"
+  url "https://files.pythonhosted.org/packages/d2/e1/52870fd21530e50abd1531487f7088c695a02c2b4f4ccb5ce4db0a38884b/phonedrop-1.0.1.tar.gz"
+  sha256 "d31e4a8dbd4dff0a72ff8ef8b23b84c4862b17a04bd3c4302178cbce7b64f247"
   license "MIT"
 
   depends_on :macos
